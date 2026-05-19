@@ -1,3 +1,4 @@
+![Logo](logo-500.webp)
 # fieldstobarrels-comments
 
 This repository hosts the comment threads for **[From Fields to Barrels](https://www.fieldstobarrels.com)** — a local history site about Adelaide's Southern Vales.
